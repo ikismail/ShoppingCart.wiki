@@ -29,33 +29,32 @@ E-Commerce Website Using Spring MVC in Maven Is staeted and it is in Under Const
   
 Home Page:
 
-
-![Alt text]({{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/Home.jpg|Home }} "Home Page")
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/Home.jpg|Home }} 
 
 
 
 Registration From:
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/registrationForm.jpg)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/registrationForm.jpg|Registeration}}
 
 
 
 Login Form:
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/LoginForm.jpg)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/LoginForm.jpg|Login}}
 
 
 
 Admin Login: 
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/AdminLogin.jpg)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/AdminLogin.jpg|AdminLogin}}
 
 
 
 Admin Adding Product: 
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/AdminLoginAddProduct.jpg)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/AdminLoginAddProduct.jpg|Admin Adding Product}}
 
 
 
 Admin Product List :
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/AdminLogin.jpg)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/AdminLogin.jpg|Admin Product List}}
 Admin can Add Product 
 Admin can Edit Product
 Admin can Remove Product
@@ -63,27 +62,27 @@ Admin can Remove Product
 
 
 Admin User Management:
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/AdminLoginUserManagement.jpg)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/AdminLoginUserManagement.jpg|Admin User Management}}
 
 
 
 Adding Product to the Cart:
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/cartList.jpg)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/cartList.jpg|Adding Product to the Cart}}
 
 
 Contact Us: 
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/ContactUs.png)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/ContactUs.png|Contact Us}}
 
 
 * WebFlow:
 Confirm User Details and Biling Address:
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/ConfirmCustomerDetails.png)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/ConfirmCustomerDetails.png|Confirmation}}
 
 Confirm Shipping :
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/ConfirmShippingAddress.png)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/ConfirmShippingAddress.png|Confirmation Shipping}}
 
 Receipt:
 ![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/Receipt.png)
 
 Thank You Page:
-![Alt text](https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/ThankYou.png)
+{{https://github.com/ikismail/ShoppingCart/blob/master/src/main/webapp/WEB-INF/resource/images/screenshots/ThankYou.png|Thank You}}
